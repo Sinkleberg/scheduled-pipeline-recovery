@@ -1,0 +1,98 @@
+{
+  "initial": [
+    {
+      "window": "2026-01-12",
+      "csv": "window,event_id,order_id,event_kind,net_cents\n2026-01-12,EVT-15001,000024,sale,12000\n2026-01-12,EVT-15002,000024,return,-2000\n",
+      "handoff": {
+        "window": "2026-01-12",
+        "row_count": 2,
+        "sum_cents": 10000,
+        "sha256": "0055cce866b7da79a62d2b89a7387e78c240ba0fb6668d243aaa51641cf3068a"
+      }
+    },
+    {
+      "window": "2026-01-14",
+      "csv": "window,event_id,order_id,event_kind,net_cents\n2026-01-14,EVT-15005,003080,sale,8800\n2026-01-14,EVT-15006,003080,return,-1750\n",
+      "handoff": {
+        "window": "2026-01-14",
+        "row_count": 2,
+        "sum_cents": 7050,
+        "sha256": "00802b4e1e593953be772430a2c9dff9622dff032cdac7e51f0b2960cfe40a97"
+      }
+    },
+    {
+      "window": "2026-01-16",
+      "csv": "window,event_id,order_id,event_kind,net_cents\n2026-01-16,EVT-15010,008120,sale,4800\n2026-01-16,EVT-15010,008120,return,-600\n",
+      "handoff": {
+        "window": "2026-01-16",
+        "row_count": 2,
+        "sum_cents": 4200,
+        "sha256": "1b8b5272f8b764ef82839f586170295b7bbeb7cc5310076bdc25723c2177f3d9"
+      }
+    },
+    {
+      "window": "2026-01-17",
+      "csv": "window,event_id,order_id,event_kind,net_cents\n2026-01-17,EVT-15012,009201,sale,5100\n2026-01-17,EVT-15013,017003,sale,2400\n",
+      "handoff": {
+        "window": "2026-01-17",
+        "row_count": 2,
+        "sum_cents": 7500,
+        "sha256": "50c54e8b7f0802d5de83063e4dec067ed0d3a001fe816d2098a546d74c1c0509"
+      }
+    },
+    {
+      "window": "2026-01-18",
+      "csv": "window,event_id,order_id,event_kind,net_cents\n2026-01-18,EVT-15014,020401,sale,1950\n",
+      "handoff": {
+        "window": "2026-01-18",
+        "row_count": 1,
+        "sum_cents": 1950,
+        "sha256": "d90098899bde9d52a32da04f9f930391b4cb965b8ac57e344fc9166a03a47ba7"
+      }
+    }
+  ],
+  "repairs": [
+    {
+      "window": "2026-01-15",
+      "csv": "window,event_id,order_id,event_kind,net_cents\n2026-01-15,EVT-15007,006414,sale,7700\n2026-01-15,EVT-15008,006414,return,-1200\n2026-01-15,EVT-15009,007321,sale,3850\n",
+      "handoff": {
+        "window": "2026-01-15",
+        "row_count": 3,
+        "sum_cents": 10350,
+        "sha256": "77a1d540fc4e3d55a21ab4e9ec6e7a6739417afd546197baf11519e9f58c9df5"
+      }
+    },
+    {
+      "window": "2026-01-16",
+      "csv": "window,event_id,order_id,event_kind,net_cents\n2026-01-16,EVT-15010,008120,sale,4800\n2026-01-16,EVT-15011,008120,return,-600\n",
+      "handoff": {
+        "window": "2026-01-16",
+        "row_count": 2,
+        "sum_cents": 4200,
+        "sha256": "27e29e69d3d6616ac60069af17cb90211c790df660748e6561cd246c34ae87cf"
+      }
+    },
+    {
+      "window": "2026-01-17",
+      "csv": "window,event_id,order_id,event_kind,net_cents\n2026-01-17,EVT-15012,009201,sale,2400\n2026-01-17,EVT-15013,017003,sale,5100\n",
+      "handoff": {
+        "window": "2026-01-17",
+        "row_count": 2,
+        "sum_cents": 7500,
+        "sha256": "50c54e8b7f0802d5de83063e4dec067ed0d3a001fe816d2098a546d74c1c0509"
+      }
+    }
+  ],
+  "recover_first": [
+    {
+      "window": "2026-01-13",
+      "csv": "window,event_id,order_id,event_kind,net_cents\n2026-01-13,EVT-15003,000088,sale,6500\n2026-01-13,EVT-15004,001016,sale,3150\n",
+      "handoff": {
+        "window": "2026-01-13",
+        "row_count": 2,
+        "sum_cents": 9650,
+        "sha256": "33c7bda5f7b6be35ddcba97ce7b2632f48d151df13f53e68be70bcfb352c1bea"
+      }
+    }
+  ]
+}

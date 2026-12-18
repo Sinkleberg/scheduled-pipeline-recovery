@@ -1,0 +1,141 @@
+{
+  "summary": {
+    "windows_checked": 6,
+    "missed_windows": 4,
+    "recovered_windows": 4,
+    "recovered_rows": 9,
+    "recovered_cents": 31700,
+    "final_rows": 13,
+    "final_net_cents": 48750,
+    "open_alerts_after_repair": 0,
+    "resolved_alerts": 4
+  },
+  "before": {
+    "through": "2026-01-17",
+    "due": 6,
+    "missing": [
+      "2026-01-13",
+      "2026-01-15",
+      "2026-01-16",
+      "2026-01-17"
+    ],
+    "invalid_receipts": []
+  },
+  "first_catch_up": [
+    {
+      "window": "2026-01-12",
+      "outcome": "already_complete"
+    },
+    {
+      "window": "2026-01-13",
+      "outcome": "committed",
+      "rows": 2,
+      "net_cents": 9650
+    },
+    {
+      "window": "2026-01-14",
+      "outcome": "already_complete"
+    },
+    {
+      "window": "2026-01-15",
+      "outcome": "held",
+      "reason": "missing_drop"
+    },
+    {
+      "window": "2026-01-16",
+      "outcome": "held",
+      "reason": "duplicate_source_event"
+    },
+    {
+      "window": "2026-01-17",
+      "outcome": "held",
+      "reason": "source_fingerprint_mismatch"
+    }
+  ],
+  "crash_and_overlap": {
+    "competitor": "busy",
+    "worker_exit": 91,
+    "staged_rows": 2,
+    "staged_markers": 1,
+    "staged_journal": 1,
+    "staged_alert_resolutions": 1,
+    "visible_rows_after_crash": 0,
+    "visible_marker_after_crash": false,
+    "database_state_unchanged": true,
+    "alert_preserved_open": true
+  },
+  "local_alerts": [
+    [
+      "2026-01-13",
+      "missing_drop",
+      "resolved"
+    ],
+    [
+      "2026-01-15",
+      "missing_drop",
+      "resolved"
+    ],
+    [
+      "2026-01-16",
+      "duplicate_source_event",
+      "resolved"
+    ],
+    [
+      "2026-01-17",
+      "source_fingerprint_mismatch",
+      "resolved"
+    ]
+  ],
+  "alerts_repeated_without_duplicates": true,
+  "after_repair": {
+    "through": "2026-01-17",
+    "due": 6,
+    "missing": [],
+    "invalid_receipts": []
+  },
+  "window_totals": [
+    [
+      "2026-01-12",
+      2,
+      10000
+    ],
+    [
+      "2026-01-13",
+      2,
+      9650
+    ],
+    [
+      "2026-01-14",
+      2,
+      7050
+    ],
+    [
+      "2026-01-15",
+      3,
+      10350
+    ],
+    [
+      "2026-01-16",
+      2,
+      4200
+    ],
+    [
+      "2026-01-17",
+      2,
+      7500
+    ]
+  ],
+  "idempotent_replay": {
+    "unchanged": true,
+    "windows_checked": 6
+  },
+  "false_success_control": {
+    "sum_unchanged": true,
+    "mismatching_event_ids": [
+      "EVT-15003",
+      "EVT-15004"
+    ],
+    "completed_receipt_rejected": true,
+    "alert_reason": "output_receipt_mismatch"
+  }
+}
