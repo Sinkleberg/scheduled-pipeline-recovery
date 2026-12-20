@@ -1,5 +1,7 @@
 # Scheduled pipeline recovery
 
+![Four highlighted dates on a January calendar represent the missed settlement windows recovered in a local replay.](evidence/cover.png)
+
 ## Buyer summary
 
 This local settlement pipeline finds missed business dates, validates incoming exports, and catches up after an interruption. A competing writer is refused, and an abrupt exit rolls back staged settlement rows, the completion receipt, and the alert resolution together. In the fictional replay, four missed windows restored nine rows and $317.00 net, and independent checks caught two wrong event amounts that a total-only check would miss.
